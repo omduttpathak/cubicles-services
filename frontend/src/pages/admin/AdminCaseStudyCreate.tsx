@@ -201,8 +201,6 @@ export default function AdminCaseStudyCreate() {
         published_at: publishImmediately ? new Date().toISOString() : null,
       }
 
-      console.log("Creating case study:", payload)
-
       await createAdminCaseStudy(payload)
 
       toast.success(
